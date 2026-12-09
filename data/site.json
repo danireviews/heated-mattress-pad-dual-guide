@@ -1,0 +1,459 @@
+{
+  "brand": "WarmZone",
+  "repoSlug": "heated-mattress-pad-dual-guide",
+  "metaTitle": "Best Dual-Zone Heated Mattress Pads for Couples (2027)",
+  "metaDescription": "Compare 4 dual-zone heated mattress pads and bed climate systems in 2027. Check deep-pocket fit up to 21 in, low-EMF wires, forced-air cooling, and timers.",
+  "h1": "Best Dual-Zone Heated Mattress Pads & Bed Climate Systems (2027)",
+  "lead": "Couples rarely agree on sleep temperature, and shallow-skirt pads pop off thick pillow-top mattresses overnight. We verified 2027 mattress pocket depth, independent dual-zone heat settings, auto shut-off timers, and wire-free forced-air or hydro climate alternatives across four top sleep systems.",
+  "verifiedBadge": "2027 Verified Dual-Zone Bed Climate Specs",
+  "heroAlt": "Dual-zone heated mattress pad and climate control bedside setup on a deep-pocket queen bed",
+  "heroCaption": "Deep-pocket mattress fit, independent left-right controls, and active cooling architecture separate restful dual-zone systems from generic heated pads.",
+  "navCompareLabel": "Beautyrest vs. BedJet 3",
+  "footerSummary": "WarmZone publishes independent, spec-verified 2027 buying guides for dual-zone heated mattress pads and active bedroom climate systems.",
+  "methodologyText": "WarmZone audits 2027 dual-zone heated mattress pads and bed climate systems against published manufacturer sizing charts, UL/ETL thermal safety specs, heat-step granularity, programmable auto shut-off timers, and under-bed clearance requirements. Our interactive matcher filters strictly by mattress depth, cooling capability, wire-free construction, and budget tier.",
+  "theme": {
+    "accent": "#9A3412",
+    "accentHover": "#7C2D12",
+    "bg": "#FAF8F5",
+    "accentSoft": "#FFF7ED",
+    "surfaceTint": "#F4EFE8",
+    "footerBg": "#1C1512",
+    "displayFont": "'Newsreader', Georgia, serif",
+    "googleFontsUrl": "https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,600;6..72,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+  },
+  "siblingLinks": [
+    {
+      "label": "LullTone: Non-Looping White Noise Machines",
+      "url": "https://danireviews.github.io/white-noise-baby-sleep-guide/"
+    },
+    {
+      "label": "PureSpout: Countertop RO Water Filters",
+      "url": "https://danireviews.github.io/countertop-ro-water-filter-guide/"
+    },
+    {
+      "label": "TileTorque: Cordless Electric Spin Scrubbers",
+      "url": "https://danireviews.github.io/electric-spin-scrubber-guide/"
+    },
+    {
+      "label": "DaniReviews 2027 Hardware Guide Hub",
+      "url": "https://danireviews.github.io/"
+    }
+  ],
+  "matcher": {
+    "kicker": "Interactive Mattress Fit & Climate Matcher",
+    "title": "Match a dual-zone bed warmer to your mattress",
+    "subtitle": "Set your mattress depth, summer cooling needs, wire-free preference, and budget range to rank verified 2027 dual-zone options.",
+    "controls": [
+      {
+        "id": "mattressDepth",
+        "type": "range",
+        "label": "Your mattress thickness/depth",
+        "help": "Measure from the bottom seam to the crown of any pillow top or foam topper so elastic skirts stay tucked.",
+        "min": 10,
+        "max": 22,
+        "step": 1,
+        "unit": "in",
+        "default": 15
+      },
+      {
+        "id": "needCooling",
+        "type": "toggle",
+        "label": "Need active summer cooling as well as winter heating",
+        "help": "Switches from traditional electric heating pads to dual-season forced-air or circulating hydro systems.",
+        "default": false
+      },
+      {
+        "id": "needWireFree",
+        "type": "toggle",
+        "label": "Require zero electric wires inside the mattress",
+        "help": "Eliminates woven heating filaments inside the sleep surface using external air blowers or water tubes.",
+        "default": false
+      },
+      {
+        "id": "needUnder200",
+        "type": "toggle",
+        "label": "Prefer budget traditional pad under $200",
+        "help": "Filters out premium active climate hardware to focus strictly on classic plug-in dual-zone electric pads.",
+        "default": false
+      }
+    ],
+    "rules": [
+      {
+        "type": "minMetric",
+        "control": "mattressDepth",
+        "metric": "maxDepthIn",
+        "hard": true,
+        "bonus": 8,
+        "penalty": 28,
+        "passMsg": "Clears up to {actual} in mattress depth (fits your {target} in bed securely)",
+        "failMsg": "Pocket skirt tops out at {actual} in — too shallow for your {target} in mattress"
+      },
+      {
+        "type": "requireBool",
+        "control": "needCooling",
+        "metric": "hasActiveCooling",
+        "hard": true,
+        "bonus": 12,
+        "penalty": 30,
+        "passMsg": "Provides active summer cooling alongside rapid winter bed warming",
+        "failMsg": "Heating-only electric pad — offers zero active cooling on warm nights"
+      },
+      {
+        "type": "requireBool",
+        "control": "needWireFree",
+        "metric": "isWireFree",
+        "hard": true,
+        "bonus": 12,
+        "penalty": 30,
+        "passMsg": "Zero electric heating wires inside your sleep surface (external air or hydro unit)",
+        "failMsg": "Uses thin electric heating wires woven inside the quilted mattress pad"
+      },
+      {
+        "type": "requireBool",
+        "control": "needUnder200",
+        "metric": "isUnder200",
+        "hard": true,
+        "bonus": 10,
+        "penalty": 28,
+        "passMsg": "Traditional dual-zone electric pad priced well below the $200 budget mark",
+        "failMsg": "Active dual-season bed climate hardware priced well above sub-$200 heated pads"
+      }
+    ]
+  },
+  "products": [
+    {
+      "id": "beautyrest-heated-cotton",
+      "name": "Beautyrest Heated Cotton Mattress Pad",
+      "shortName": "Beautyrest Cotton Pad",
+      "award": "Best Traditional Cotton Dual-Zone Pad",
+      "summary": "Pairs breathable machine-washable cotton ticking with low-EMF Secure Comfort wiring, 20 independent heat levels per side (Queen, King, and Cal King), and an extra-deep 18 to 21 inch pocket skirt. A built-in 10-hour auto shut-off and pre-heat cycle handle chilly winter nights effortlessly.",
+      "baseScore": 86,
+      "amazonQuery": "Beautyrest Heated Cotton Mattress Pad dual zone deep pocket",
+      "specs": [
+        { "label": "Heating Tech", "value": "Low-EMF Secure Comfort" },
+        { "label": "Dual Controls", "value": "20 levels · 10 hr shut-off" },
+        { "label": "Pocket Depth", "value": "Deep 18–21 in stretch" },
+        { "label": "Top Fabric", "value": "Machine-washable cotton" }
+      ],
+      "metrics": {
+        "maxDepthIn": 21,
+        "hasActiveCooling": false,
+        "isWireFree": false,
+        "isUnder200": true
+      },
+      "pros": [
+        "Extra-deep 18 to 21 inch elastic skirt stays anchored on plush pillow-top mattresses without popping off",
+        "20 fine-grained heat settings and breathable cotton top deliver smooth dual-zone warmth with low-EMF wiring"
+      ],
+      "con": "Heating only (no summer cooling) and fixed 10-hour auto shut-off rather than custom short 1-to-12 hour timers.",
+      "table": {
+        "tech": "Low-EMF Secure Comfort electric wire",
+        "zones": "Dual-zone (Queen/King/Cal King) · 20 settings",
+        "range": "Warming only · 10 hr auto shut-off",
+        "depth": "18 to 21 in deep pocket",
+        "care": "Machine washable cotton top"
+      }
+    },
+    {
+      "id": "sunbeam-restful-quilted",
+      "name": "Sunbeam Restful Quilted Heated Pad",
+      "shortName": "Sunbeam Restful Pad",
+      "award": "Best Programmable Timer Budget Pad",
+      "summary": "An affordable dual-zone quilted heated pad (Queen and larger) featuring 12 heat levels and a flexible 1 to 12 hour programmable auto shut-off timer. Fits mattresses up to 18 inches deep and supports both machine washing and tumble drying.",
+      "baseScore": 83,
+      "amazonQuery": "Sunbeam Restful Quilted dual zone heated mattress pad",
+      "specs": [
+        { "label": "Heating Tech", "value": "Quilted electric wire" },
+        { "label": "Dual Controls", "value": "12 levels · 1–12 hr timer" },
+        { "label": "Pocket Depth", "value": "Fits up to 18 in deep" },
+        { "label": "Care / Fabric", "value": "Washer & dryer safe poly" }
+      ],
+      "metrics": {
+        "maxDepthIn": 18,
+        "hasActiveCooling": false,
+        "isWireFree": false,
+        "isUnder200": true
+      },
+      "pros": [
+        "Flexible 1 to 12 hour selectable auto shut-off lets you pre-warm sheets for 1–2 hours before auto-powering down",
+        "Machine washable and dryer-safe quilted polyester construction at an accessible dual-zone price"
+      ],
+      "con": "18-inch pocket depth is tight on 19–21 inch mattresses, and polyester breathes less than 100% cotton.",
+      "table": {
+        "tech": "Quilted electric wire",
+        "zones": "Dual-zone (Queen+) · 12 settings",
+        "range": "Warming only · 1–12 hr selectable timer",
+        "depth": "Up to 18 in mattress depth",
+        "care": "Machine washable & dryer safe polyester"
+      }
+    },
+    {
+      "id": "bedjet-3-dual",
+      "name": "BedJet 3 Dual Zone Climate System",
+      "shortName": "BedJet 3 Dual Zone",
+      "award": "Best Wire-Free Forced-Air Heat & Cool",
+      "summary": "Replaces in-mattress wires and water tubing entirely by channeling temperature-controlled air (66°F to 104°F) through a dual-zone Cloud Sheet from two under-bed base units. Fits any mattress depth (requires 6 inches of under-bed height) with Wi-Fi/Bluetooth Biorhythm schedules.",
+      "baseScore": 84,
+      "amazonQuery": "BedJet 3 Dual Zone Climate Comfort System Cloud Sheet",
+      "specs": [
+        { "label": "Climate Tech", "value": "Forced-air (Zero wires)" },
+        { "label": "Temp Range", "value": "66°F–104°F heat & cool" },
+        { "label": "Mattress Fit", "value": "Any depth (6 in under-bed)" },
+        { "label": "Smart Control", "value": "Wi-Fi/BT Biorhythm + remote" }
+      ],
+      "metrics": {
+        "maxDepthIn": 24,
+        "hasActiveCooling": true,
+        "isWireFree": true,
+        "isUnder200": false
+      },
+      "pros": [
+        "Zero wires or liquid inside your bed while delivering rapid 3-minute sauna warming plus sweat-wicking airflow cooling",
+        "Fits any mattress depth cleanly and lets each partner program multi-stage overnight Biorhythm temperature curves"
+      ],
+      "con": "Requires 6 inches of open under-bed clearance (or adjacent floor space) and costs far more than plug-in electric pads.",
+      "table": {
+        "tech": "Forced-air via Dual-Zone Cloud Sheet (zero wires)",
+        "zones": "Independent dual-zone base units + remotes",
+        "range": "66°F–104°F active cool & turbo heat",
+        "depth": "Any mattress depth (6 in under-bed clearance)",
+        "care": "Cloud Sheet washes like a regular cotton sheet"
+      }
+    },
+    {
+      "id": "chilipad-dock-pro",
+      "name": "Chilipad Dock Pro (Sleepme)",
+      "shortName": "Chilipad Dock Pro",
+      "award": "Best Hydro Active Cooling & High Heat",
+      "summary": "Circulates temperature-regulated water across a split dual-zone mattress topper from 55°F deep cooling up to 115°F warming with zero electric wires in the bed. Fits mattresses up to 20 inches deep and pairs with the Wi-Fi Sleepme app and Warm Awake alarms.",
+      "baseScore": 82,
+      "amazonQuery": "Sleepme Chilipad Dock Pro dual zone bed cooling heating",
+      "specs": [
+        { "label": "Climate Tech", "value": "Circulating hydro topper" },
+        { "label": "Temp Range", "value": "55°F–115°F deep cool/heat" },
+        { "label": "Mattress Fit", "value": "Up to 20 in mattress depth" },
+        { "label": "Smart Control", "value": "Wi-Fi app + Warm Awake" }
+      ],
+      "metrics": {
+        "maxDepthIn": 20,
+        "hasActiveCooling": true,
+        "isWireFree": true,
+        "isUnder200": false
+      },
+      "pros": [
+        "Widest true temperature span (55°F–115°F) handles both hot sleepers in July and cold feet in January",
+        "Split dual-zone hydro pad removes electric heating wires from the bed and fits deep 20-inch mattresses"
+      ],
+      "con": "Requires periodic distilled water top-offs and maintenance solution, plus a premium investment above electric pads.",
+      "table": {
+        "tech": "Active circulating hydro-cooling & heating",
+        "zones": "Split dual-zone thermal control units",
+        "range": "55°F–115°F active hydro range",
+        "depth": "Up to 20 in mattress depth",
+        "care": "Machine-washable topper + distilled water care"
+      }
+    }
+  ],
+  "tableTitle": "2027 Dual-Zone Heated Mattress Pad & Climate Spec Matrix",
+  "tableSubtitle": "Heating architecture, independent dual-zone controls, temperature and timer range, mattress depth fit, and laundry care.",
+  "tableColumns": [
+    { "key": "tech", "label": "Heating / Cooling Tech" },
+    { "key": "zones", "label": "Dual-Zone Controls" },
+    { "key": "range", "label": "Temp / Timer Range" },
+    { "key": "depth", "label": "Mattress Fit" },
+    { "key": "care", "label": "Wash & Maintenance" }
+  ],
+  "criteriaTitle": "Four comfort and safety specs behind dual-zone bed warmers",
+  "criteriaSubtitle": "Why pocket depth, thermal technology, EMF/wire comfort, and memory-foam compatibility matter before buying.",
+  "criteria": [
+    {
+      "title": "Measure true mattress depth before choosing a pocket skirt",
+      "body": "Modern hybrid and pillow-top beds frequently measure 15 to 19 inches thick before adding a topper. An 18-inch skirt like the Sunbeam Restful Pad fits standard beds cleanly, while 19 to 21 inch mattresses need the deeper Beautyrest Cotton Pad (18–21 in), Chilipad Dock Pro (up to 20 in), or depth-agnostic BedJet 3."
+    },
+    {
+      "title": "Electric heated pads vs. forced-air vs. active hydro systems",
+      "body": "Traditional electric pads (Beautyrest, Sunbeam) cost under $200, run dead silent, and turn icy sheets toasty in minutes, yet offer zero summer cooling. Forced-air (BedJet 3, 66°F–104°F) dries humidity under your comforter with zero wires, while circulating water (Chilipad Dock Pro, 55°F–115°F) delivers the coldest active mattress-surface drop."
+    },
+    {
+      "title": "Checking memory-foam and latex mattress heat policies",
+      "body": "High prolonged contact heat can soften dense memory foam or void select foam mattress warranties. Programmable 1–12 hour shut-off timers (Sunbeam) or low-EMF moderate settings let you pre-warm your bed for 45 minutes and taper down overnight—or choose forced-air warming inside a top Cloud Sheet (BedJet 3) that warms your blanket air without overheating foam underneath."
+    },
+    {
+      "title": "Dual-zone availability starts at Queen size",
+      "body": "Across traditional heated pads like Beautyrest and Sunbeam, Twin, Twin XL, and Full sizes ship with a single controller, while Queen, King, and California King include two independent controllers so each partner selects their own warmth level without cords crossing the bed."
+    }
+  ],
+  "faqTitle": "Dual-Zone Heated Mattress Pad FAQs (2027)",
+  "faqs": [
+    {
+      "q": "Do Queen, King, and California King heated mattress pads include two separate controllers?",
+      "a": "Yes. Both the Beautyrest Heated Cotton Mattress Pad and Sunbeam Restful Quilted Heated Pad include dual independent controllers starting at Queen size and continuing through King and California King. Twin, Twin XL, and Full sizes ship with a single controller unless you pair two Twin XL units on a Split King adjustable base."
+    },
+    {
+      "q": "Can you feel the heating wires under a fitted sheet on modern pads?",
+      "a": "Low-EMF cotton quilted pads like the Beautyrest use thin, flexible wire looms cushioned beneath cotton batting so most sleepers barely notice them under a percale sheet. If you have sensitive joints or want zero electric wires anywhere inside the mattress, choose forced-air (BedJet 3) or a hydro topper (Chilipad Dock Pro)."
+    },
+    {
+      "q": "Is a heated mattress pad safe to use on a memory foam mattress?",
+      "a": "Always verify your mattress brand's warranty before leaving an electric pad on high all night, because sustained direct heat can soften viscoelastic foam. Pre-heating your bed for 30 to 60 minutes on a 1–12 hour timer (Sunbeam) or using a BedJet 3—which warms the air inside your top Cloud Sheet rather than baking the foam below—protects mattress longevity."
+    },
+    {
+      "q": "What is the best dual-zone heated mattress pad for couples where one partner sleeps hot?",
+      "a": "If one partner simply wants zero heat while the other warms their side, a traditional Beautyrest or Sunbeam dual-zone pad works cleanly for under $200. If the warm partner actively sweats at night and wants real cooling down to 55°F–66°F while the other side heats, step up to the BedJet 3 Dual Zone or Chilipad Dock Pro."
+    },
+    {
+      "q": "How should you wash a dual-zone heated mattress pad without breaking the wires?",
+      "a": "Detach both power cords completely, wash on a gentle cold-to-warm cycle without bleach, and never wring or iron the pad. Line drying or low-heat tumble drying (where rated, such as the Sunbeam Restful Pad) protects internal wire insulation and keeps dual-zone connectors operating reliably."
+    }
+  ],
+  "versus": {
+    "title": "Beautyrest Heated Cotton Pad vs. BedJet 3 Dual Zone (2027)",
+    "subtitle": "Silent sub-$200 cotton warming vs. wire-free forced-air cooling and heat.",
+    "aName": "Beautyrest Heated Cotton Mattress Pad",
+    "aShort": "Beautyrest Cotton Pad",
+    "aRole": "Low-EMF Cotton Dual-Zone Pad",
+    "aBlurb": "Delivers silent, breathable cotton warming with 20 dual-zone heat settings, 10-hour auto shut-off, and an extra-deep 18 to 21 inch pocket skirt.",
+    "aQuery": "Beautyrest Heated Cotton Mattress Pad dual zone deep pocket",
+    "bName": "BedJet 3 Dual Zone Climate System",
+    "bShort": "BedJet 3 Dual Zone",
+    "bRole": "Wire-Free Forced-Air Heat & Cool",
+    "bBlurb": "Uses two under-bed air engines and a dual-zone Cloud Sheet for 66°F–104°F active cooling and turbo heating with zero wires inside your mattress.",
+    "bQuery": "BedJet 3 Dual Zone Climate Comfort System Cloud Sheet",
+    "dimensions": [
+      {
+        "label": "Budget Value (Sub-$200 Accessibility)",
+        "edge": "Beautyrest Cotton Pad",
+        "aValue": "Traditional sub-$200 electric pad",
+        "aScore": 96,
+        "bValue": "Premium dual-unit climate system",
+        "bScore": 52
+      },
+      {
+        "label": "Summer Cooling & Sweat Relief",
+        "edge": "BedJet 3 Dual Zone",
+        "aValue": "Winter warming only (no cooling)",
+        "aScore": 25,
+        "bValue": "Active forced-air cooling to 66°F",
+        "bScore": 96
+      },
+      {
+        "label": "Zero Wires Inside Sleep Surface",
+        "edge": "BedJet 3 Dual Zone",
+        "aValue": "Low-EMF electric heating wires",
+        "aScore": 64,
+        "bValue": "100% wire-free & water-free bed",
+        "bScore": 98
+      },
+      {
+        "label": "Whisper-Silent Bedroom Operation",
+        "edge": "Beautyrest Cotton Pad",
+        "aValue": "Completely silent radiant warmth",
+        "aScore": 98,
+        "bValue": "Soft airflow blower hum under bed",
+        "bScore": 74
+      },
+      {
+        "label": "Mattress Depth & Under-Bed Fit",
+        "edge": "Tie",
+        "aValue": "Fits 18–21 in beds, 0 in under-bed",
+        "aScore": 88,
+        "bValue": "Any bed depth, needs 6 in under-bed",
+        "aScore": 86
+      },
+      {
+        "label": "Smart Biorhythm Overnight Scheduling",
+        "edge": "BedJet 3 Dual Zone",
+        "aValue": "20 manual steps + 10 hr shut-off",
+        "aScore": 72,
+        "bValue": "Wi-Fi/BT multi-stage sleep curves",
+        "bScore": 96
+      }
+    ],
+    "buyAIf": [
+      "You want silent, breathable cotton winter bed warming with 20 dual-zone heat settings under $200.",
+      "Your bed frame is a low platform or storage base without 6 inches of open under-bed clearance.",
+      "You love gentle radiant warmth beneath your fitted sheet and do not need summer bed cooling."
+    ],
+    "buyBIf": [
+      "You want both winter turbo warming (up to 104°F) and sweat-drying summer airflow cooling (down to 66°F).",
+      "You insist on zero electric wires and zero water tubes inside your mattress.",
+      "You want Wi-Fi/Bluetooth Biorhythm schedules that automatically shift temperature between bedtime and wake-up."
+    ]
+  },
+  "accessoriesTitle": "Recommended Bedding & Climate Setup Pairings",
+  "accessoriesSubtitle": "Breathable percale sheets, clearance risers, and hydro-care kits maximize thermal transfer and hardware lifespan.",
+  "accessories": [
+    {
+      "role": "Breathable Heat Transfer",
+      "name": "Deep-Pocket 100% Organic Percale Cotton Fitted Sheet",
+      "reason": "Crisp percale cotton conducts radiant warmth cleanly without trapping night sweat and stretches neatly over 18 to 21 inch heated mattress pads.",
+      "amazonQuery": "deep pocket 100 organic percale cotton fitted sheet 21 inch",
+      "ctaLabel": "Check Deep-Pocket Sheet on Amazon"
+    },
+    {
+      "role": "Forced-Air Clearance",
+      "name": "Low-Profile Under-Bed Storage Risers (For Forced-Air Units)",
+      "reason": "Adds stable elevation to low platform frames so BedJet 3 blowers and air hoses clear the required 6-inch under-bed height neatly.",
+      "amazonQuery": "heavy duty bed frame risers 6 inch under bed clearance",
+      "ctaLabel": "Check Bed Risers on Amazon"
+    },
+    {
+      "role": "Hydro Maintenance",
+      "name": "Distilled Water & Hydro-Pad Maintenance Solution Kit",
+      "reason": "Prevents mineral scaling and bio-buildup inside Chilipad Dock Pro water loops so pumps stay quiet and cooling flow stays strong all year.",
+      "amazonQuery": "bed cooling system maintenance cleaner solution hydro mattress pad",
+      "ctaLabel": "Check Hydro Care Kit on Amazon"
+    }
+  ],
+  "buyingGuide": {
+    "h1": "How to Choose a Dual-Zone Heated Mattress Pad or Bed Climate System in 2027",
+    "shortTitle": "2027 Bed Climate Guide",
+    "metaDescription": "Complete 2027 guide to dual-zone heated mattress pads: deep-pocket fit, electric wire vs. forced-air vs. hydro cooling, timers, and memory foam safety.",
+    "intro": "Dual-zone bedding solves the classic cold-feet vs. hot-sleeper standoff, yet shoppers frequently pick the wrong architecture or pocket depth. Use this 2027 technical guide to match your mattress construction, under-bed space, and year-round climate needs.",
+    "sections": [
+      {
+        "heading": "1. Decide Between Heating-Only Electric Pads and Year-Round Active Climate",
+        "body": "Start by asking whether bedroom overheating bothers either partner from May through September. If you only want cozy winter sheets, traditional dual-zone electric pads deliver unbeatable silent value under $200. If night sweats strike year-round, forced-air or circulating water hardware pays for itself in uninterrupted sleep.",
+        "bullets": [
+          "Beautyrest Heated Cotton and Sunbeam Restful deliver quiet sub-$200 winter warming with dual controllers.",
+          "BedJet 3 uses forced air (66°F–104°F) to dry humidity fast and warm sheets in minutes with zero wires in the bed.",
+          "Chilipad Dock Pro circulates chilled or heated water (55°F–115°F) for the deepest active cooling drop directly under your back."
+        ]
+      },
+      {
+        "heading": "2. Measure Exact Mattress Depth and Under-Bed Clearance",
+        "body": "Do not guess based on nominal mattress specs—pillow tops and foam toppers add 2 to 4 inches quickly. Likewise, check under your bed frame before ordering an external blower or hydro control unit.",
+        "bullets": [
+          "Measure vertical thickness at the center edge: 18 in covers Sunbeam, up to 20 in covers Dock Pro, and 18–21 in covers Beautyrest Cotton.",
+          "BedJet 3 fits any mattress depth but needs 6 inches of open clearance under the frame or space beside the foot of the bed.",
+          "Split King adjustable beds require two separate Twin XL pads or a dedicated dual-zone active setup so independent head/foot articulation never pinches cords."
+        ]
+      },
+      {
+        "heading": "3. Compare Control Granularity, Timers, and Bedside Ergonomics",
+        "body": "At 2 AM you want backlit, intuitive controls that do not blind the room. Fine heat stepping prevents the common annoyance where level 3 feels cool while level 4 feels overly warm.",
+        "bullets": [
+          "Beautyrest's 20 heat levels give much finer micro-adjustments than basic 5-level pads.",
+          "Sunbeam's 1–12 hour programmable auto shut-off lets you set a brief 1-hour bedtime pre-heat automatically.",
+          "BedJet 3 and Chilipad Dock Pro add Wi-Fi app curves and warm-awake temperature ramps that nudge you awake gently."
+        ]
+      },
+      {
+        "heading": "4. Check Top Fabric Breathability and Care Requirements",
+        "body": "Whatever sits directly beneath your fitted sheet determines how well your bed breathes when the heater is turned off.",
+        "bullets": [
+          "Cotton-top pads like Beautyrest breathe noticeably cooler than synthetic polyester when one partner leaves their side off.",
+          "Always unplug controller harnesses completely before gentle-cycle washing and skip harsh fabric softeners or bleach.",
+          "Hydro pads need distilled water and periodic maintenance solution to keep internal cooling channels pristine."
+        ]
+      }
+    ],
+    "checklist": [
+      "Measure your exact mattress depth including toppers (10 to 22 inches) and match it against the pocket skirt limit.",
+      "Confirm you are ordering Queen, King, or California King (or two Twin XL units for Split King) to get independent dual-zone controls.",
+      "Verify whether you need active summer cooling (BedJet 3 or Chilipad Dock Pro) or silent sub-$200 winter warming.",
+      "Check for 6 inches of open under-bed clearance before choosing a forced-air climate unit.",
+      "Review your memory-foam mattress warranty and prefer pre-heat timers or wire-free Cloud Sheet warming if direct pad heat is restricted."
+    ]
+  }
+}

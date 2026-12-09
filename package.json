@@ -1,0 +1,14 @@
+{
+  "name": "heated-mattress-pad-dual-guide",
+  "version": "1.0.0",
+  "description": "WarmZone 2027 zero-iframe static SEO guide and interactive spec matcher for dual-zone heated mattress pads and bed climate systems.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "build": "node scripts/build.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
